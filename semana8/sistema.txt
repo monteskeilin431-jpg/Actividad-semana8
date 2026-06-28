@@ -1,0 +1,3 @@
+El comando "uname -a" muestra información del kernel de Linux, el nombre del equipo, la versión del sistema operativo y otros detalles del entorno.
+El comando "whoami" muestra el nombre del usuario que está ejecutando la sesión de terminal.
+Conocer esta información es útil al administrar un servidor porque permite identificar el sistema que se está usando, verificar que se trabaja en la máquina correcta y confirmar el usuario que tiene acceso.
